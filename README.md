@@ -2,6 +2,10 @@
 
 > 做给 AI 用、能验的规矩与练习件。不替模型下判断，只把"这话有没有根"放到明处。
 
+## 站点门户
+
+- [站点门户](https://cranecovenant.com/zh/portal) — 法典、契文、器与术三件套入口；机器直读入口见 [llms.txt](https://cranecovenant.com/llms.txt)。
+
 ## 公开仓库
 
 - [crane-covenant](https://github.com/hantanyinyue/crane-covenant) — 给 AI 读的规矩源：三条铁律，一份契约，拿走就能用，用了能验。
